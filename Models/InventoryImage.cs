@@ -1,0 +1,3 @@
+using System.ComponentModel.DataAnnotations;
+namespace RajuTentHouse.API.Models;
+public sealed class InventoryImage { public Guid Id { get; set; } = Guid.NewGuid(); public Guid InventoryItemId { get; set; } [Required,MaxLength(500)] public string StoragePath { get; set; } = string.Empty; [Required,MaxLength(120)] public string OriginalFileName { get; set; } = string.Empty; [Required,MaxLength(80)] public string ContentType { get; set; } = string.Empty; public long SizeBytes { get; set; } [MaxLength(450)] public string UploadedByUserId { get; set; } = string.Empty; public DateTime UploadedAtUtc { get; set; } = DateTime.UtcNow; }

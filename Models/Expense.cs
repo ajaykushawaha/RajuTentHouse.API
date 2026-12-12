@@ -1,0 +1,3 @@
+using System.ComponentModel.DataAnnotations;
+namespace RajuTentHouse.API.Models;
+public sealed class Expense { public Guid Id { get; set; } = Guid.NewGuid(); [Required, MaxLength(80)] public string Category { get; set; } = "Other"; [Required, MaxLength(250)] public string Description { get; set; } = string.Empty; [Range(typeof(decimal), "0.01", "99999999")] public decimal Amount { get; set; } public DateTime ExpenseDate { get; set; } = DateTime.Today; [MaxLength(40)] public string PaymentMethod { get; set; } = "Cash"; [MaxLength(120)] public string? Vendor { get; set; } [MaxLength(256)] public string? CreatedBy { get; set; } public DateTime CreatedAtUtc { get; set; } = DateTime.UtcNow; }

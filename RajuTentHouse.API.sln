@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RajuTentHouse.API", "RajuTentHouse.API.csproj", "{9E803FDA-D4B9-EFD8-C96D-4601D439A4EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E803FDA-D4B9-EFD8-C96D-4601D439A4EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E803FDA-D4B9-EFD8-C96D-4601D439A4EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E803FDA-D4B9-EFD8-C96D-4601D439A4EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E803FDA-D4B9-EFD8-C96D-4601D439A4EA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3BF45AA-9FF7-4C57-9C50-13EA044643F1}
+	EndGlobalSection
+EndGlobal

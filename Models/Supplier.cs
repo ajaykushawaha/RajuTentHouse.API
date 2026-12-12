@@ -1,0 +1,3 @@
+using System.ComponentModel.DataAnnotations;
+namespace RajuTentHouse.API.Models;
+public sealed class Supplier { public Guid Id { get; set; } = Guid.NewGuid(); [Required,MaxLength(160)] public string Name { get; set; } = string.Empty; [MaxLength(120)] public string? ContactPerson { get; set; } [MaxLength(30)] public string? Phone { get; set; } [MaxLength(254)] public string? Email { get; set; } [MaxLength(500)] public string? Address { get; set; } [MaxLength(80)] public string? TaxNumber { get; set; } [MaxLength(1000)] public string? Notes { get; set; } public bool IsActive { get; set; } = true; public DateTime CreatedAtUtc { get; set; } = DateTime.UtcNow; }

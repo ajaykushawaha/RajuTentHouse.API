@@ -1,0 +1,3 @@
+using System.ComponentModel.DataAnnotations;
+namespace RajuTentHouse.API.Models;
+public sealed class ServiceOffering { public Guid Id { get; set; } = Guid.NewGuid(); [Required, MaxLength(120)] public string Name { get; set; } = string.Empty; [Required, MaxLength(60)] public string Category { get; set; } = "Tent & Canopy"; [MaxLength(1200)] public string? Description { get; set; } [Range(typeof(decimal), "0", "99999999")] public decimal StartingPrice { get; set; } [MaxLength(30)] public string PriceUnit { get; set; } = "per event"; [MaxLength(500)] public string? ImageUrl { get; set; } public bool IsActive { get; set; } = true; public int SortOrder { get; set; } public DateTime CreatedAtUtc { get; set; } = DateTime.UtcNow; }

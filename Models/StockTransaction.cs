@@ -1,0 +1,3 @@
+using System.ComponentModel.DataAnnotations;
+namespace RajuTentHouse.API.Models;
+public sealed class StockTransaction { public Guid Id { get; set; } = Guid.NewGuid(); public Guid InventoryItemId { get; set; } public InventoryItem? InventoryItem { get; set; } [Required,MaxLength(30)] public string Type { get; set; } = string.Empty; public int Quantity { get; set; } [MaxLength(120)] public string? Reference { get; set; } public Guid? BookingId { get; set; } [MaxLength(1000)] public string? Notes { get; set; } [MaxLength(450)] public string CreatedByUserId { get; set; } = string.Empty; public DateTime CreatedAtUtc { get; set; } = DateTime.UtcNow; }
